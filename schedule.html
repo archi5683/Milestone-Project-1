@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule - CampusFest</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="brand">
+                <img src="logo.jpg" alt="CampusFest Logo" class="logo">
+                <span>CampusFest</span>
+            </div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+    <section class="schedule-section">
+
+        <div class="schedule-heading">
+            <span class="event-tag">15–17 JANUARY 2027</span>
+            <h1>Festival Schedule</h1>
+            <p>
+                Three days filled with performances, competitions,
+                creativity and unforgettable experiences.
+            </p>
+        </div>
+
+        <div class="day-buttons">
+            <button class="day-btn active" data-day="day1">
+                Day 1 - Cultural
+            </button>
+
+            <button class="day-btn" data-day="day2">
+                Day 2 - Technical
+            </button>
+
+            <button class="day-btn" data-day="day3">
+                Day 3 - Creative
+            </button>
+        </div>
+
+        <div id="scheduleContent">
+            <!-- Timetable will appear here -->
+        </div>
+<div class="download-section">
+    <button class="download-btn" onclick="window.print()">
+        Download Schedule
+    </button>
+</div>
+    </section>
+
+<section class="countdown-section">
+
+    <span class="event-tag">SAVE THE DATE</span>
+
+    <h2>CampusFest is Almost Here!</h2>
+
+    <p>Get ready for three unforgettable days of fun, creativity and celebration.</p>
+
+    <div class="countdown-container">
+
+        <div class="countdown-box">
+            <h3 id="days">00</h3>
+            <span>Days</span>
+        </div>
+
+        <div class="countdown-box">
+            <h3 id="hours">00</h3>
+            <span>Hours</span>
+        </div>
+
+        <div class="countdown-box">
+            <h3 id="minutes">00</h3>
+            <span>Minutes</span>
+        </div>
+
+        <div class="countdown-box">
+            <h3 id="seconds">00</h3>
+            <span>Seconds</span>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+    <footer class="footer">
+        <p>&copy; 2027 CampusFest. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
